@@ -1,6 +1,82 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "dateLabel": "13 December 2026",
+      "finds": [
+        {
+          "id": "df-20261213-01",
+          "name": "Nintendo Switch 2 System",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/01-nintendo-switch-2.jpg",
+          "link": "https://www.amazon.com/dp/B0F3GWXLTS?tag=amirali98460b-20",
+          "category": "Tech"
+        },
+        {
+          "id": "df-20261213-02",
+          "name": "Chef Preserve Compact Vacuum Sealer for Food (+ 30 Reusable Vacuum Bags)",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/02-chef-preserve-vacuum-sealer.jpg",
+          "link": "https://www.amazon.com/dp/B0D3ZBFMW6?tag=amirali98460b-20",
+          "category": "Home & Kitchen"
+        },
+        {
+          "id": "df-20261213-03",
+          "name": "Dyson Airwrap Origin Multi-Styler",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/03-dyson-airwrap-origin.jpg",
+          "link": "https://www.amazon.com/dp/B0DMXJXWH3?tag=amirali98460b-20",
+          "category": "Beauty"
+        },
+        {
+          "id": "df-20261213-04",
+          "name": "JW PEI Women's Hana Mini Tote Bag (Brown, Faux Suede)",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/04-jw-pei-hana-tote.jpg",
+          "link": "https://www.amazon.com/dp/B0D46ZDLJB?tag=amirali98460b-20",
+          "category": "Fashion"
+        },
+        {
+          "id": "df-20261213-05",
+          "name": "e.l.f. Glow Reviver Slipstick, Tinted Lip Oil Stick, Pink-Me Energy",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/05-elf-lip-oil-stick.jpg",
+          "link": "https://www.amazon.com/dp/B0G1H4XR1W?tag=amirali98460b-20",
+          "category": "Beauty"
+        },
+        {
+          "id": "df-20261213-06",
+          "name": "HPBS 5000A Jump Starter with Air Compressor, 150 PSI Tire Inflator (Red)",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/06-hpbs-jump-starter.jpg",
+          "link": "https://www.amazon.com/dp/B0G7YQGM2L?tag=amirali98460b-20",
+          "category": "Tech"
+        },
+        {
+          "id": "df-20261213-07",
+          "name": "Downy Unstopables Unlimited Collection Scent Booster Beads, No. 26, 21.1 oz",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/07-downy-unstopables-no26.jpg",
+          "link": "https://www.amazon.com/dp/B0FGDT2PWW?tag=amirali98460b-20",
+          "category": "Home & Kitchen"
+        },
+        {
+          "id": "df-20261213-08",
+          "name": "Every Man Jack Beard Essentials Gift Set for Men – 5 Full-Size Products – Sandalwood",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/08-every-man-jack-beard-kit.jpg",
+          "link": "https://www.amazon.com/dp/B0B84DJXSW?tag=amirali98460b-20",
+          "category": "Beauty"
+        },
+        {
+          "id": "df-20261213-09",
+          "name": "BetterMe Pilates Essential Kit (Chocolate Brown)",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/09-betterme-pilates-kit.jpg",
+          "link": "https://www.amazon.com/dp/B0FZKYV5QT?tag=amirali98460b-20",
+          "category": "Fashion"
+        },
+        {
+          "id": "df-20261213-10",
+          "name": "Mr. Sketch Scented Markers, Chisel Tip, 12 Count",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-13/10-mr-sketch-markers.jpg",
+          "link": "https://www.amazon.com/dp/B00006IFH0?tag=amirali98460b-20",
+          "category": "Toys & Kids"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "dateLabel": "12 December 2026",
       "finds": [
