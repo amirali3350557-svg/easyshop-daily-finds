@@ -1,6 +1,82 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "dateLabel": "15 December 2026",
+      "finds": [
+        {
+          "id": "df-20261215-01",
+          "name": "DJI Mic Mini Wireless Lavalier Microphone",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/01-dji-mic-mini.jpg",
+          "link": "https://www.amazon.com/dp/B0DDLD9X2P?tag=amirali98460b-20",
+          "category": "Tech"
+        },
+        {
+          "id": "df-20261215-02",
+          "name": "Amazon Kindle Paperwhite 16GB Jade",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/02-kindle-paperwhite-jade.jpg",
+          "link": "https://www.amazon.com/dp/B0CFPHV9ZN?tag=amirali98460b-20",
+          "category": "Tech"
+        },
+        {
+          "id": "df-20261215-03",
+          "name": "Ninja CREAMi Scoop & Swirl Soft Serve Maker",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/03-ninja-creami-scoop-swirl.jpg",
+          "link": "https://www.amazon.com/dp/B0HCQYBWNR?tag=amirali98460b-20",
+          "category": "Home & Kitchen"
+        },
+        {
+          "id": "df-20261215-04",
+          "name": "Breville Bambino Plus Espresso Machine Olive",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/04-breville-bambino-plus.jpg",
+          "link": "https://www.amazon.com/dp/B0DBN1QR8G?tag=amirali98460b-20",
+          "category": "Home & Kitchen"
+        },
+        {
+          "id": "df-20261215-05",
+          "name": "medicube Zero Pore Pads Mild 2.0",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/05-medicube-zero-pore-pads.jpg",
+          "link": "https://www.amazon.com/dp/B0CW1KV8B6?tag=amirali98460b-20",
+          "category": "Beauty"
+        },
+        {
+          "id": "df-20261215-06",
+          "name": "Kitsch Satin Pillowcase Champagne",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/06-kitsch-satin-pillowcase.jpg",
+          "link": "https://www.amazon.com/dp/B0CCWSGSCT?tag=amirali98460b-20",
+          "category": "Beauty"
+        },
+        {
+          "id": "df-20261215-07",
+          "name": "Trendy Queen 2 Piece Lounge Set",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/07-trendy-queen-lounge-set.jpg",
+          "link": "https://www.amazon.com/dp/B0FF1BHPDY?tag=amirali98460b-20",
+          "category": "Fashion"
+        },
+        {
+          "id": "df-20261215-08",
+          "name": "Dokotoo Wide Leg Jeans Black",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/08-dokotoo-wide-leg-jeans.jpg",
+          "link": "https://www.amazon.com/dp/B0GN2PVQQF?tag=amirali98460b-20",
+          "category": "Fashion"
+        },
+        {
+          "id": "df-20261215-09",
+          "name": "LEGO Botanicals Pretty Pink Flower Bouquet 10342",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/09-lego-pretty-pink-bouquet.jpg",
+          "link": "https://www.amazon.com/dp/B0DHLJ6TR9?tag=amirali98460b-20",
+          "category": "Toys & Kids"
+        },
+        {
+          "id": "df-20261215-10",
+          "name": "NeeDoh Snowball Crunch",
+          "image": "https://raw.githubusercontent.com/amirali3350557-svg/easyshop-daily-finds/main/images/2026-12-15/10-needoh-snowball-crunch.jpg",
+          "link": "https://www.amazon.com/dp/B07HN89TDM?tag=amirali98460b-20",
+          "category": "Toys & Kids"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "dateLabel": "14 December 2026",
       "finds": [
